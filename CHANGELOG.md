@@ -1,5 +1,12 @@
 # discord-wrapped
 
+## 0.6.1
+
+### Patch Changes
+
+- bd661f1: Clear “Finding patterns…” when a Report refresh finishes, and keep text and link sharing available if a Share Card can’t be exported.
+- b8a17eb: Fix reel share cards on iPhone Safari so the preview fills the frame and shows the full message count.
+
 ## 0.6.0
 
 ### Minor Changes
